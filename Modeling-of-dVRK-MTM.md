@@ -171,6 +171,5 @@ struct MTM_closed
     SpatialTransform X_p;
     SpatialTransform X_s;
     double mass, virtual_mass;
-    unsigned int body_a_id, body_b_id, body_c_id, body_d_id, body_virtual_id, body_e_id, body_f_id, body_g_id, body_h_id, body_i_id, body_j_id;
+    unsigned int body_a_id, body_b_id, body_c_id, body_d_id, body_virtual_id, body_e_id, body_f_id, body_g_id, body_h_id, body_i_id, body_j_id;};
 ```
-};

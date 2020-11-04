@@ -8,5 +8,5 @@
 * [Dynamics methods](https://github.com/collaborative-robotics/lightweight_dynamics_class/wiki/Dynamics-APIs)
 
 
-**Dynamics model test**
+**Model test**
 * [Controller Design](https://github.com/collaborative-robotics/lightweight_dynamics_class/wiki/Lightweight-Dynamics-Class)

@@ -3,4 +3,5 @@ This repository provides a lightweight dynamics class based on an open-source dy
 
 The lightweight dynamics class contains a subset of methods available in RBDL such as the inverse dynamics, forward dynamics, Jacobian matrix, Forward kinematics, Inverse kinematics, etc. Two systems (a serial manipulator and a four-bar linkage mechanism) are modeled to demonstrate the steps required for creating dynamic models in RBDL. Both models are stock models found in the [AMBF simulator](https://github.com/WPI-AIM/ambf). The dynamic models are further tested on the AMBF simulator by implementing a simple gravity compensation controller to evaluate the performance and accuracy of the dynamic model.
 
+### References:
 [1] https://github.com/ORB-HD/rbdl-orb
